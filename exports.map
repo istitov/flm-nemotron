@@ -1,0 +1,4 @@
+{
+    global: flm_model_extension_query_v1;
+    local: *;
+};

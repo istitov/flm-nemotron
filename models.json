@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "models": {
+    "nemotron3-nano": {
+      "4b": {
+        "supported_platforms": [
+          "aie2p"
+        ],
+        "name": "NVIDIA-Nemotron-3-Nano-4B-NPU2",
+        "url": "https://huggingface.co/jeremyfowers/NVIDIA-Nemotron-3-Nano-4B-NPU2/resolve/dd9842df8dc318724bfbdba063c5a934bf625a4a",
+        "file_url": "https://huggingface.co/api/models/jeremyfowers/NVIDIA-Nemotron-3-Nano-4B-NPU2/tree/dd9842df8dc318724bfbdba063c5a934bf625a4a",
+        "use_hf_token": false,
+        "size": 3347502085,
+        "flm_min_version": "1.0.17",
+        "files": [
+          "config.json",
+          "tokenizer_config.json",
+          "chat_template.jinja",
+          "tokenizer.json",
+          "generation_config.json",
+          "model.q4nx"
+        ],
+        "file_records": [
+          {
+            "path": "config.json",
+            "size": 1456,
+            "sha256": "6e256ae6d6f1ab5f84322a45c1bb8c93d66d00436d2c3b356598b8ff9085b32d"
+          },
+          {
+            "path": "tokenizer_config.json",
+            "size": 188094,
+            "sha256": "b0bd38b55919f9984d05a6f3d4af25916e2d3de7969d94313639c5066ac29be4"
+          },
+          {
+            "path": "chat_template.jinja",
+            "size": 10504,
+            "sha256": "ab7813c3abdd9cb655905a410728b26c7884eca45ddfab8d9f931553485a7862"
+          },
+          {
+            "path": "tokenizer.json",
+            "size": 17077484,
+            "sha256": "623c34567aebb18582765289fbe23d901c62704d6518d71866e0e58db892b5b7"
+          },
+          {
+            "path": "generation_config.json",
+            "size": 171,
+            "sha256": "4892b7a6418b50ad6854010881854d536c3efff148324455ad6535061aad28c5"
+          },
+          {
+            "path": "model.q4nx",
+            "size": 3330224376,
+            "sha256": "3ad6ff94a9d147168e71a7c89796db1c3d8d40cbbb5e66dd354d821013c09947"
+          }
+        ],
+        "default_context_length": 4096,
+        "max_prefill_len": 256,
+        "details": {
+          "format": "NPU2",
+          "family": "nemotron-h",
+          "think": true,
+          "parameter_size": "4B",
+          "quantization_level": "Q4_1"
+        },
+        "frontend_provider": "builtin",
+        "backend": "flm",
+        "backend_provider": "builtin",
+        "tools": false,
+        "label": [
+          "chat",
+          "reasoning"
+        ],
+        "footprint": 5
+      }
+    },
+    "nemotron3.5-lightning": {
+      "30b-a3b": {
+        "supported_platforms": [
+          "aie2p"
+        ],
+        "name": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NPU2",
+        "url": "https://huggingface.co/istitov/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NPU2/resolve/ba6de9f0b79e7bd591d0a1b98ec47fef33468fbf",
+        "file_url": "https://huggingface.co/api/models/istitov/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NPU2/tree/ba6de9f0b79e7bd591d0a1b98ec47fef33468fbf",
+        "use_hf_token": true,
+        "size": 22155906465,
+        "flm_min_version": "1.0.17",
+        "files": [
+          "config.json",
+          "tokenizer_config.json",
+          "chat_template.jinja",
+          "tokenizer.json",
+          "generation_config.json",
+          "special_tokens_map.json",
+          "model.q4nx"
+        ],
+        "file_records": [
+          {
+            "path": "config.json",
+            "size": 2352,
+            "sha256": "a3827a0f5e311547b40943dc081e3ff2f8a277466e8c1a3df2291e8db8a7617c"
+          },
+          {
+            "path": "tokenizer_config.json",
+            "size": 177269,
+            "sha256": "c731e61173e65d790b0ca7c45db70dec0c810989fc966341e050943a0335e0e9"
+          },
+          {
+            "path": "chat_template.jinja",
+            "size": 9867,
+            "sha256": "58933db77d3099b4f78c55a38347a72e1ea05b97d6bd8f38775303dc0194e0a9"
+          },
+          {
+            "path": "tokenizer.json",
+            "size": 17077484,
+            "sha256": "623c34567aebb18582765289fbe23d901c62704d6518d71866e0e58db892b5b7"
+          },
+          {
+            "path": "generation_config.json",
+            "size": 210,
+            "sha256": "0ed94823ae737b507aef6af01e837041b7aa2fb0306793a310cd201d89a31ff4"
+          },
+          {
+            "path": "special_tokens_map.json",
+            "size": 563,
+            "sha256": "e9435fefd6d838fd9fcbbc44b97a8e3ff322be7f6dfb7e4fd2468586574bb52b"
+          },
+          {
+            "path": "model.q4nx",
+            "size": 22138638720,
+            "sha256": "f1c9020ebc6f42a5898fae68cb843e91037d9773e26af0623460a7e737dbc264"
+          }
+        ],
+        "default_context_length": 4096,
+        "max_prefill_len": 256,
+        "details": {
+          "format": "NPU2",
+          "family": "nemotron-h",
+          "think": true,
+          "parameter_size": "30B-A3B",
+          "quantization_level": "Q4_1"
+        },
+        "frontend_provider": "builtin",
+        "backend": "flm",
+        "backend_provider": "builtin",
+        "tools": false,
+        "label": [
+          "chat",
+          "reasoning"
+        ],
+        "footprint": 6
+      }
+    }
+  }
+}
